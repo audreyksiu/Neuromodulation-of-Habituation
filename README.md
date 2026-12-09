@@ -25,7 +25,7 @@ Analysis source code repository (Github): https://github.com/audreyksiu/Neuromod
 Make sure that you have MATLAB installed with the requirements listed below. Raw and processed data can be obtained from the Dataverse link mentioned above or from the authors upon request.
 
 ### Prerequisites
-The code was executed using the following MATLAB version and platform:\
+The code was executed using the following MATLAB version and platform:
 ```
 26.2.0.3386108 (R2026b)
 Platform: PCWIN64
